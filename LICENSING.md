@@ -37,6 +37,17 @@ Beerware 的原文是「as long as you retain this notice you can do whatever yo
 
 采纳时还需核对 `LICENSE-MITNC-1.0` 的版权行（现写作 `chenx5452321 and the ysm-ai-engine contributors`）。
 
+## 决定采用之后
+
+前四件事谈定后，剩下的改动是机械的，可以一次做完。当前需要改的位置一共四处，分布在三个文件：
+
+1. `LICENSE` 换成 MITNC-1.0 的全文，`LICENSE-MITNC-1.0` 删除：同一份文本只留一个文件。
+2. `pyproject.toml` 的 `license.text` 由 `Beerware` 改为新许可的标识。
+3. `README.md` 三处同步：开头的徽章（`License: Beerware`，链接指向 `LICENSE`）、目录树里 `LICENSE` 那行的注释，以及文末「本项目基于 THE BEER-WARE LICENSE 开源」一段——该段还要保留「历史贡献提交沿用其原有 MIT 授权」，因为它约束的是旧提交，不随换证失效。
+4. 在改用新许可的第一个版本的发布说明里写明变更与日期，并注明已发布的版本仍为 Beerware 与 MIT。
+
+需要的话，这份提案可以转成实现分支，按上面四步一次改完，由权利人决定合并与否。
+
 ## 一句实话
 
 Beerware 的原意是「随便用，觉得值就请我喝杯啤酒」。要把某家公司的使用排除出去，许可证能给的是**名义依据**，不是技术强制；对已经被取得的历史副本更是谈不上约束。
